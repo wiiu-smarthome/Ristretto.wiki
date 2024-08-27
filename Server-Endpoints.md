@@ -14,7 +14,7 @@ Server endpoints are categorized and named by their action. For example, `/devic
 
 # Title
 - GET `/title/current`: Returns the name of the current title active and running.
-- GET `/title/list`: Returns a list of all titles on the system that are vWii/Wii U games or system/account applications in JSON format. The returned output is given as {"(The title ID in base 10)": "(The title's long display name field)"}
+- GET `/title/list`: Returns a list of all titles on the system that are Wii/Wii U games or system/account applications in JSON format. The returned output is given as {"(The title ID in base 10)": "(The title's long display name field)"}
 
 # Launch
 - POST `/launch/menu`: Launches the Wii U Menu (Wara Wara Plaza).
