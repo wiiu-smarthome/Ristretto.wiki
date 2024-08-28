@@ -1,7 +1,7 @@
 Server endpoints are categorized and named by their action. For example, `/device/serial_id` gets the serial ID, and since the field internally is called `serial_id`, the endpoint is named so respectively.
 
 # Misc
-- GET `/`: a basic endpoint for device discovery purposes
+- GET `/`: a basic endpoint for device discovery purposes. It returns in text "Ristretto".
 
 # Device Information
 - GET `/device/serial_id`: Returns the serial id.
