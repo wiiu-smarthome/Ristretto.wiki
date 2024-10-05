@@ -20,12 +20,21 @@ Server endpoints are categorized and named by their action. For example, `/devic
 - POST `/launch/settings`: Launches System Settings
 - POST `/launch/title`: Launches a title given the parameter in JSON format as follows: {"title": "(The title ID in base 10)"}
 
+## System Settings Targets
+- POST `/launch/settings/internet`: Launches Internet Settings
+- POST `/launch/settings/data_management`: Launches Data Management Settings
+- POST `/launch/settings/tv_remote`: Launches GamePad TV Remote Functionality Settings
+- POST `/launch/settings/date_time`: Launches Date & Time Settings
+- POST `/launch/settings/country`: Launches Country Settings
+- POST `/launch/settings/quick_start`: Launches Quick Start Settings
+- POST `/launch/settings/tv_connection`: Launches TV Connection Settings
+
 # Power
 - POST `/power/shutdown`: Shutdown the Wii U.
 - POST `/power/reboot`: Reboot the Wii U.
 
 # Switch
-- POST `/switch/emanual`: Switches to the current game or application's electronic manual.
+- POST `/switch/emanual`: Switches to the current game or application's electronic manual, if it has one.
 
 # Title
 - GET `/title/current`: Returns the name of the current title active and running.
