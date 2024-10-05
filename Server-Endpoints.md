@@ -4,7 +4,7 @@ Server endpoints are categorized and named by their action. For example, `/devic
 - GET `/`: a basic endpoint for device discovery purposes. It returns in text "Ristretto".
 
 # Device Information
-- GET `/device/hardware_version`: Returns the hardware version from the BSP. See corresponding values in the bsp.h header file in WUT.
+- GET `/device/hardware_version`: Returns the hardware version from the BSP. See corresponding values in the [bsp.h](https://wut.devkitpro.org/bsp_8h_source.html) header file in WUT.
 - GET `/device/model_number`: Returns the Wii U model number. This is WUP-XXX.
 - GET `/device/serial_id`: Returns the serial id.
 - GET `/device/version`: Returns the current Wii U system version.
