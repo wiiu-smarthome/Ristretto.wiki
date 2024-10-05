@@ -29,13 +29,21 @@ Server endpoints are categorized and named by their action. For example, `/devic
 - POST `/launch/settings/quick_start`: Launches Quick Start Settings
 - POST `/launch/settings/tv_connection`: Launches TV Connection Settings
 
+# ODD (Optical Disc Drive)
+- GET `/odd/titleid`: Returns the title ID of the game in the ODD. This only works for Wii U games - a Wii game will show as title ID "0", just like if the drive is empty.
+
 # Power
 - POST `/power/shutdown`: Shutdown the Wii U.
 - POST `/power/reboot`: Reboot the Wii U.
 
 # Switch
 - POST `/switch/emanual`: Switches to the current game or application's electronic manual, if it has one.
+- POST `/switch/hbm`: Switches to the Home Button Menu (WARNING: It does not switch out. Calling this while the Home Button Menu is active will crash or soft lock the console)
 
 # Title
 - GET `/title/current`: Returns the name of the current title active and running.
-- GET `/title/list`: Returns a list of all titles on the system that are Wii/Wii U games or system/account applications in JSON format. The returned output is given as {"(The title ID in base 10)": "(The title's long display name field)"}
+- GET `/title/list`: Returns a list of all titles on the system that are Wii/Wii U games or system/account applications in JSON format. It will return the languages in their specified translation as configured in the plugin config settings. If there is no translation, it falls back to the English translated title long name. The returned output is given as {"(The title ID in base 10)": "(The title's long display name field)"}
+
+# Virtual Wii (vWii)
+- POST `/vwii/launch/menu`: Launches the vWii System Menu
+- POST `/vwii/launch/data_manager`: Launches the vWii Data Manager.
