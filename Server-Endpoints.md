@@ -4,13 +4,20 @@ Server endpoints are categorized and named by their action. For example, `/devic
 - GET `/`: a basic endpoint for device discovery purposes. It returns in text "Ristretto".
 
 # Device Information
-- GET `/device/serial_id`: Returns the serial id.
+- GET `/device/hardware_version`: Returns the hardware version from the BSP. See corresponding values in the bsp.h header file in WUT.
 - GET `/device/model_number`: Returns the Wii U model number. This is WUP-XXX.
+- GET `/device/serial_id`: Returns the serial id.
 - GET `/device/version`: Returns the current Wii U system version.
 
+# GamePad
+- GET `/gamepad/battery`: Returns the GamePad's battery level. It returns `0` if charging: otherwise, returns an integer value from 1 to 6.
 
 # Launch
 - POST `/launch/menu`: Launches the Wii U Menu (Wara Wara Plaza).
+- POST `/launch/miistudio`: Launches Mii Maker
+- POST `/launch/notifications`: Launches Notifications applet
+- POST `/launch/parental`: Launches Parental Controls
+- POST `/launch/settings`: Launches System Settings
 - POST `/launch/title`: Launches a title given the parameter in JSON format as follows: {"title": "(The title ID in base 10)"}
 
 # Power
