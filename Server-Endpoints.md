@@ -47,3 +47,8 @@ Server endpoints are categorized and named by their action. For example, `/devic
 # Virtual Wii (vWii)
 - POST `/vwii/launch/menu`: Launches the vWii System Menu
 - POST `/vwii/launch/data_manager`: Launches the vWii Data Manager.
+
+# Next Release (1.2)
+New endpoints getting added for the next release.
+
+- GET `/title/current/type`: Returns the decimal value of the current MCP application type. See the corresponding values in the [mcp.h](https://wut.devkitpro.org/mcp_8h_source.html#l00025) header file in WUT.
