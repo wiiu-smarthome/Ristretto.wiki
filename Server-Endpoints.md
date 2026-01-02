@@ -1,9 +1,12 @@
 Server endpoints are categorized and named by their action. For example, `/device/serial_id` gets the serial ID, and since the field internally is called `serial_id`, the endpoint is named so respectively.
 
+> Note: This will soon be migrated to proper API spec docs
+
 # Misc
 - GET `/`: a basic endpoint for device discovery purposes. It returns in text "Ristretto".
 
 # Device Information
+- GET `/device/info`: Returns [a JSON](https://github.com/wiiu-smarthome/Ristretto/blob/c4b1825ab00a1c4455981658a0e78b115c21611b/src/endpoints/device.cpp#L41) containing all hardware information.
 - GET `/device/hardware_version`: Returns the hardware version from the BSP. See corresponding values in the [bsp.h](https://wut.devkitpro.org/bsp_8h_source.html) header file in WUT.
 - GET `/device/model_number`: Returns the Wii U model number. This is WUP-XXX.
 - GET `/device/serial_id`: Returns the serial id.
